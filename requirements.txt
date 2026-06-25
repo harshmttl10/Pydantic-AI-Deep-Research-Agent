@@ -1,0 +1,7 @@
+pydantic-ai
+openai
+gradio
+python-dotenv
+ddgs
+beautifulsoup4
+httpx
